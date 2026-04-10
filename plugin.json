@@ -1,0 +1,6 @@
+{
+   "name": "test-plugin-repo",
+   "description": "A test plugin for CCA retrieved using URL via https in a repo",
+   "skills": "skills/",
+   "agents": "agents/"
+ }
